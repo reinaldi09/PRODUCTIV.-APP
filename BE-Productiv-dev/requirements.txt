@@ -1,0 +1,7 @@
+SQLAlchemy==2.0.43
+psycopg2-binary
+google-generativeai
+fastapi
+uvicorn
+python-jose
+openai
