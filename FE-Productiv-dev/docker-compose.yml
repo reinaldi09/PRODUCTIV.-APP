@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  productiv-app:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    environment:
+      # - SUPABASE_URL=https://trcozurolmtvxpkqiwhd.supabase.co
+      # - SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRyY296dXJvbG10dnhwa3Fpd2hkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAzNjcxODgsImV4cCI6MjA3NTk0MzE4OH0.uL1HEsgh5i9gSj1apZCoLXXplI5Ub8Yxoj9zYEtzwsI
+      - SUPABASE_URL=https://hadtpwpkkdngjocodevd.supabase.co
+      - SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhhZHRwd3Bra2RuZ2pvY29kZXZkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAzNjY0NDgsImV4cCI6MjA3NTk0MjQ0OH0.5BXMOzK7czG98yaHV3bPYIE1VB7t1m2z49hS_SRWY1w
+    
+    restart: unless-stopped
